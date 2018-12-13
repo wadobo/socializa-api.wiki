@@ -1,5 +1,3 @@
-Explain models:
-
 * **Game**: this model will save title, descriptions, start_date and end_date of game. By other hand, a Game instance can be a template witch will be used for created games based in this template game. Finally, Game will have associatte a **Preference** models.
 * Preference: será un modelo asociado directamente con Game, donde guardaremos las variables modificables del juego, como la distancia de visión o de interacción, y si los Player se verán o no entre ellos.
 
